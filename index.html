@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="calculator" aria-label="Calculator">
+      <section class="display-screen">
+        <svg
+          id="screen-icon"
+          class="status-icon"
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+        >
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+
+        <div class="display-bottom">
+          <div id="previous-operand" class="previous-operand"></div>
+          <div class="divider"></div>
+          <div id="current-operand" class="current-operand">0</div>
+        </div>
+      </section>
+
+      <section class="controls-bar">
+        <div
+          id="theme-toggle"
+          class="theme-switch-wrapper"
+          role="switch"
+          aria-checked="true"
+          tabindex="0"
+          title="Toggle Dark/Light Mode"
+        >
+          <div class="toggle-track">
+            <div class="toggle-thumb">
+              <span class="toggle-dot"></span>
+            </div>
+          </div>
+          <span id="theme-label" class="theme-label">
+            Night mode
+            <svg viewBox="0 0 24 24">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </span>
+        </div>
+
+        <div class="utility-actions">
+          <button
+            type="button"
+            class="util-btn"
+            data-action="delete"
+            title="Backspace"
+          >
+            DEL
+          </button>
+          <button
+            type="button"
+            class="util-btn"
+            data-action="clear"
+            title="Clear All"
+          >
+            AC
+          </button>
+        </div>
+      </section>
+
+      <section class="keypad">
+        <button type="button" class="key" data-number="1">1</button>
+        <button type="button" class="key" data-number="2">2</button>
+        <button type="button" class="key" data-number="3">3</button>
+        <button type="button" class="key operator" data-operator="/">/</button>
+
+        <button type="button" class="key" data-number="4">4</button>
+        <button type="button" class="key" data-number="5">5</button>
+        <button type="button" class="key" data-number="6">6</button>
+        <button type="button" class="key operator" data-operator="*">
+          &times;
+        </button>
+
+        <button type="button" class="key" data-number="7">7</button>
+        <button type="button" class="key" data-number="8">8</button>
+        <button type="button" class="key" data-number="9">9</button>
+        <button type="button" class="key operator" data-operator="-">
+          &minus;
+        </button>
+
+        <button type="button" class="key" data-number="0">0</button>
+        <button type="button" class="key" data-number=".">.</button>
+        <button type="button" class="key equals" data-action="equals">=</button>
+        <button type="button" class="key operator" data-operator="+">+</button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
